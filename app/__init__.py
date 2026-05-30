@@ -1,0 +1,1 @@
+"""Educational RAG application package."""
